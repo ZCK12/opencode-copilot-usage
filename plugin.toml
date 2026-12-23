@@ -1,0 +1,7 @@
+id = "copilot-usage"
+name = "Copilot Usage"
+version = "1.0.0"
+contract = "1.23"
+entry = "init.ts"
+description = "Shows GitHub Copilot AI credit usage in the title bar"
+capabilities = ["process"]
