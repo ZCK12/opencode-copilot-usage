@@ -10,11 +10,32 @@ Shows your GitHub Copilot AI credit usage in the OpenCode Desktop title bar. Cli
 
 ## Install
 
-```bash
-opencode plugin add github:ZCK12/opencode-copilot-usage#main
-```
+**1. Add the plugin** using any one of these:
 
-Restart OpenCode Desktop, then enable **Copilot Usage** in **Settings > Extensions > Plugins**. It asks for the `process` permission so it can run `gh`.
+- **Ask OpenCode.** Paste this into a session:
+
+  ```text
+  Install the OpenCode plugin github:ZCK12/opencode-copilot-usage#main globally by running
+  `opencode plugin add github:ZCK12/opencode-copilot-usage#main`. If the opencode CLI isn't
+  available, add it to the "plugins" array in my global opencode.json and keep my other settings.
+  Then check that `gh` is installed and logged in.
+  ```
+
+- **Use the CLI:**
+
+  ```bash
+  opencode plugin add github:ZCK12/opencode-copilot-usage#main
+  ```
+
+- **Edit the config.** Add this to `~/.config/opencode/opencode.json`:
+
+  ```json
+  "plugins": ["github:ZCK12/opencode-copilot-usage#main"]
+  ```
+
+**2. Restart OpenCode Desktop.**
+
+**3. Enable it** in **Settings > Extensions > Plugins > Copilot Usage**. It asks for the `process` permission so it can run `gh`.
 
 ## Notes
 
