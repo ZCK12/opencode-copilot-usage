@@ -2,6 +2,8 @@
 
 Shows your GitHub Copilot AI credit usage in the OpenCode Desktop title bar. Click it for the exact numbers and reset date.
 
+![Copilot usage in the title bar, with the details popover open](screenshot.png)
+
 ## Requirements
 
 - OpenCode Desktop 2.6.7 or later
